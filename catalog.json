@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "id": "shelf-cat",
+      "title": "Shelf Cat",
+      "description": "A black cat asleep among the books",
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.0.0/images/lights-out-shelf-cat.bmp"
+    },
+    {
+      "id": "moon",
+      "title": "Moon",
+      "description": "A cratered moon",
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.0.0/images/lights-out-moon.bmp"
+    },
+    {
+      "id": "night-sea",
+      "title": "Night Sea",
+      "description": "A sailboat in moonlight",
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.0.0/images/lights-out-night-sea.bmp"
+    },
+    {
+      "id": "mist",
+      "title": "Mist",
+      "description": "Mountains fading into fog",
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.0.0/images/lights-out-mist.bmp"
+    },
+    {
+      "id": "last-train",
+      "title": "Last Train",
+      "description": "One more chapter, one more page, good night",
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.0.0/images/lights-out-last-train.bmp"
+    },
+    {
+      "id": "date-due",
+      "title": "Date Due",
+      "description": "A library slip, stamped tomorrow",
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.0.0/images/lights-out-date-due.bmp"
+    },
+    {
+      "id": "cassette",
+      "title": "Cassette",
+      "description": "Side B, played to the end",
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.0.0/images/lights-out-cassette.bmp"
+    },
+    {
+      "id": "front-page",
+      "title": "Front Page",
+      "description": "READER ASLEEP",
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.0.0/images/lights-out-front-page.bmp"
+    },
+    {
+      "id": "contours",
+      "title": "Contours",
+      "description": "A topographic map",
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.0.0/images/lights-out-contours.bmp"
+    },
+    {
+      "id": "good-night",
+      "title": "Good Night",
+      "description": "A poster in large type",
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.0.0/images/lights-out-good-night.bmp"
+    }
+  ]
+}
