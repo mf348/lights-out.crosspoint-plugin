@@ -4,61 +4,121 @@
       "id": "shelf-cat",
       "title": "Shelf Cat",
       "description": "A black cat asleep among the books",
-      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.0.0/images/lights-out-shelf-cat.bmp"
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.1.0/images/lights-out-shelf-cat.bmp"
     },
     {
       "id": "moon",
       "title": "Moon",
       "description": "A cratered moon",
-      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.0.0/images/lights-out-moon.bmp"
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.1.0/images/lights-out-moon.bmp"
     },
     {
       "id": "night-sea",
       "title": "Night Sea",
       "description": "A sailboat in moonlight",
-      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.0.0/images/lights-out-night-sea.bmp"
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.1.0/images/lights-out-night-sea.bmp"
     },
     {
       "id": "mist",
       "title": "Mist",
       "description": "Mountains fading into fog",
-      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.0.0/images/lights-out-mist.bmp"
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.1.0/images/lights-out-mist.bmp"
     },
     {
       "id": "last-train",
       "title": "Last Train",
       "description": "One more chapter, one more page, good night",
-      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.0.0/images/lights-out-last-train.bmp"
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.1.0/images/lights-out-last-train.bmp"
     },
     {
       "id": "date-due",
       "title": "Date Due",
       "description": "A library slip, stamped tomorrow",
-      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.0.0/images/lights-out-date-due.bmp"
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.1.0/images/lights-out-date-due.bmp"
     },
     {
       "id": "cassette",
       "title": "Cassette",
       "description": "Side B, played to the end",
-      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.0.0/images/lights-out-cassette.bmp"
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.1.0/images/lights-out-cassette.bmp"
     },
     {
       "id": "front-page",
       "title": "Front Page",
       "description": "READER ASLEEP",
-      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.0.0/images/lights-out-front-page.bmp"
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.1.0/images/lights-out-front-page.bmp"
     },
     {
       "id": "contours",
       "title": "Contours",
       "description": "A topographic map",
-      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.0.0/images/lights-out-contours.bmp"
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.1.0/images/lights-out-contours.bmp"
     },
     {
       "id": "good-night",
       "title": "Good Night",
       "description": "A poster in large type",
-      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.0.0/images/lights-out-good-night.bmp"
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.1.0/images/lights-out-good-night.bmp"
+    },
+    {
+      "id": "shelf-cat-x3",
+      "title": "Shelf Cat (X3)",
+      "description": "A black cat asleep among the books",
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.1.0/images-x3/lights-out-shelf-cat-x3.bmp"
+    },
+    {
+      "id": "moon-x3",
+      "title": "Moon (X3)",
+      "description": "A cratered moon",
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.1.0/images-x3/lights-out-moon-x3.bmp"
+    },
+    {
+      "id": "night-sea-x3",
+      "title": "Night Sea (X3)",
+      "description": "A sailboat in moonlight",
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.1.0/images-x3/lights-out-night-sea-x3.bmp"
+    },
+    {
+      "id": "mist-x3",
+      "title": "Mist (X3)",
+      "description": "Mountains fading into fog",
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.1.0/images-x3/lights-out-mist-x3.bmp"
+    },
+    {
+      "id": "last-train-x3",
+      "title": "Last Train (X3)",
+      "description": "One more chapter, one more page, good night",
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.1.0/images-x3/lights-out-last-train-x3.bmp"
+    },
+    {
+      "id": "date-due-x3",
+      "title": "Date Due (X3)",
+      "description": "A library slip, stamped tomorrow",
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.1.0/images-x3/lights-out-date-due-x3.bmp"
+    },
+    {
+      "id": "cassette-x3",
+      "title": "Cassette (X3)",
+      "description": "Side B, played to the end",
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.1.0/images-x3/lights-out-cassette-x3.bmp"
+    },
+    {
+      "id": "front-page-x3",
+      "title": "Front Page (X3)",
+      "description": "READER ASLEEP",
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.1.0/images-x3/lights-out-front-page-x3.bmp"
+    },
+    {
+      "id": "contours-x3",
+      "title": "Contours (X3)",
+      "description": "A topographic map",
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.1.0/images-x3/lights-out-contours-x3.bmp"
+    },
+    {
+      "id": "good-night-x3",
+      "title": "Good Night (X3)",
+      "description": "A poster in large type",
+      "url": "https://raw.githubusercontent.com/mf348/lights-out.crosspoint-plugin/v1.1.0/images-x3/lights-out-good-night-x3.bmp"
     }
   ]
 }

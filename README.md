@@ -6,9 +6,9 @@ Ten sleep screens for [CrossPoint](https://github.com/crosspoint-reader/crosspoi
 
 ## Install
 
-**On the reader:** turn on **Settings > Connectivity > Plugins**, open Plugin Hub, and install **Lights Out** from Community Plugins. Open it from Plugins and fetch the images you like.
+**On the reader:** turn on **Settings > Connectivity > Plugins**, open Plugin Hub, and install **Lights Out** from Community Plugins. Open it from Plugins and fetch the images you like. On an X3, pick the ones marked **(X3)**, on the second page.
 
-**By hand:** download the zip from [Releases](https://github.com/mf348/lights-out.crosspoint-plugin/releases) and copy the `.bmp` files into a folder named `.sleep` on the SD card. This way needs no plugins.
+**By hand:** download the zip for your reader from [Releases](https://github.com/mf348/lights-out.crosspoint-plugin/releases) (`lights-out-x3` for the X3, `lights-out` for the rest) and copy the `.bmp` files into a folder named `.sleep` on the SD card. This way needs no plugins.
 
 Then, under **Settings > Display**:
 
@@ -19,13 +19,20 @@ CrossPoint picks one at random each time it sleeps. To drop one, delete its file
 
 ## Which readers
 
-The images are 480x800, which fits the BOOX Picco and Xteink X4. There they show pixel for pixel, checked in the Picco simulator. On the X3 (528x792) CrossPoint scales them, which roughens the lines a little and trims the top and bottom.
+Each picture comes in two sizes, drawn separately so nothing is stretched:
+
+- **480x800** in [`images/`](images), for the BOOX Picco and Xteink X4.
+- **528x792** in [`images-x3/`](images-x3), for the Xteink X3.
+
+Both show pixel for pixel, checked in the Picco and X3 simulators. Other readers scale them, which roughens the lines a little.
+
+If you put the first version on an X3, delete the old files from `.sleep` (the names without `-x3`), or the reader will keep picking those too.
 
 There are no grays, so the Sleep Screen Cover Filter's Contrast setting leaves them as they are.
 
 ## Change them
 
-[`tools/draw.py`](tools/draw.py) draws all ten from code, so you can move the cat or rename the train stations. It needs Python with numpy, scipy and Pillow.
+[`tools/draw.py`](tools/draw.py) draws all ten from code (add `--x3` for the X3 size), so you can move the cat or rename the train stations. It needs Python with numpy, scipy and Pillow.
 
 ## Credits
 

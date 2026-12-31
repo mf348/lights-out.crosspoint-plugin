@@ -1,6 +1,6 @@
 # Lights Out
 
-Ten sleep screens drawn for 480x800 readers, in pure black and white. No Wi-Fi is needed after you fetch them.
+Ten sleep screens in pure black and white, sized for the Picco and X4 (480x800) and again for the X3 (528x792, marked **(X3)** in the list). No Wi-Fi is needed after you fetch them.
 
 - **Moon**, **Night Sea**, **Mist**, **Contours**
 - **Shelf Cat**, **Cassette**, **Last Train**

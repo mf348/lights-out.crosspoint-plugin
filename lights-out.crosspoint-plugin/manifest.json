@@ -3,7 +3,7 @@
   "title": "Lights Out",
   "description": "Ten sleep screens in pure black and white: a sleeping cat, the moon, a last train home and more.",
   "author": "mf348",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "compatibility": {
     "firmware_family": ["crosspoint"],
     "plugin_api_min": 1
